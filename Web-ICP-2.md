@@ -18,7 +18,7 @@ https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%202/Docu
 
 Output Screenshot: https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%202/Documentation/Task2/Code2.png
 
-Apart from that I learnt how to use flexbox and designed cubes.
+Apart from that I designed cubes.
 
 code: https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%202/Documentation/Task3/Code.png
 
