@@ -1,6 +1,7 @@
 Welcome to the Web-Mobile-2021FALL wiki!
 
 1. Installed WebStorm software in the machine.
+![](https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%201/Documentation/Web%20Strom.png)
 
 https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%201/Documentation/Web%20Strom.png
 
