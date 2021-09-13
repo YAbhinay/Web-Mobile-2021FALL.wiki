@@ -66,6 +66,8 @@ Rock Paper Scissors program program was written using JavaScript.
 
 [[https://github.com/UMKC-APL-WebMobileProgramming/ICP3-YAbhinay/blob/main/ICP%203/Documentation/RWD/Output%207.png]]
 
+![](https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%203/Documentation/Paper.png)
+
 Video Link:
 
 https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0087a78a-0b66-4b74-bc64-ada2007b9fc7
