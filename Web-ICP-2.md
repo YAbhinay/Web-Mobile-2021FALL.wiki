@@ -29,3 +29,7 @@ code: [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%202/Documentation/Task3/Code2.png]]
 
 Output Screenshot: [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%202/Documentation/Task3/Output.png]]
+
+Video Link:
+
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2e1a0776-694b-4888-bea2-ad9b00279f55
