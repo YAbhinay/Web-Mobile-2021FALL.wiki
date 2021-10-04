@@ -44,28 +44,28 @@
 
 # Outputs:
 
-* Home Page : 
+## Home Page : 
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/14.png]]
 
-* We need to enter the Recipe or Food name and the location.
+## We need to enter the Recipe or Food name and the location.
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/15.png]]
 
-* Displaying the recipe details and available location.
+## Displaying the recipe details and available location.
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/16.png]]
 
-* Navigating to the preferred location.
+## Navigating to the preferred location.
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/17.png]]
 
-* Recipe Details.
+## Recipe Details.
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/18.png]]
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/19.png]]
 
-*  Customer support and contacting details : 
+##  Customer support and contacting details : 
 
 [[https://github.com/YAbhinay/Web-Mobile-2021FALL/blob/main/Web%20ICP/ICP%206/Documentation/20.png]]
